@@ -1,0 +1,130 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #f6f9ff, #e0e7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* min-height: 100vh; */
+}
+
+/* Shipping Container */
+.shipping {
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    transition: all 0.3s ease;
+}
+
+.shipping:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.shipping h1 {
+    text-align: center;
+    color: #3a3a3a;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+    position: relative;
+}
+
+.shipping h1::after {
+    /* content: "" */
+    position: absolute;
+    width: 80px;
+    height: 3px;
+    background: #6c63ff;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+}
+
+✨ Input Groups .name .details {
+    display: flex;
+    /* flex-direction: column; */
+    gap: 1px;
+}
+
+.name {
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    gap: 20px;
+    display: flex;
+    width: 430px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 1px;
+    border: 1.5px solid #d0d0d0;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    background-color: #fafafa;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.2);
+    background-color: #fff;
+}
+
+.cityy {
+    display: flex;
+    gap: 20px;
+}
+
+
+
+/* 
+/* 💫 Submit Button */
+button {
+    background: linear-gradient(135deg, #6c63ff, #8b78ff);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 20px;
+}
+
+*/ .state,
+input {
+    padding: 10px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5a52e0, #7869f6);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+
+/* 🌍 Responsive Design */
+@media (max-width: 600px) {
+    .shipping {
+        padding: 30px 25px;
+    }
+
+    .name {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

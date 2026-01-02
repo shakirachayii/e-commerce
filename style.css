@@ -1,0 +1,27 @@
+nav {
+    background-color: rgb(104, 58, 212);
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+
+}
+
+.search {
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+}
+
+.search input {
+    width: 400px;
+    padding: 8px;
+    margin-top: 18px;
+}
+
+.cart {
+    float: right;
+    padding-left: 1100px;
+}
